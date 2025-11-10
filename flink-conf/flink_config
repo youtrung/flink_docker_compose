@@ -1,0 +1,53 @@
+jobmanager.memory.process.size: 1600Mb
+
+jobmanager.rpc.address: 52fc28cfb9b5
+
+blob.server.port: 6124
+
+query.server.port: 6125
+
+
+
+taskmanager.memory.process.size: 1728Mb
+
+taskmanager.memory.managed.size: 256m
+
+taskmanager.memory.task.heap.size: 512m
+
+taskmanager.numberOfTaskSlots: 2
+
+
+
+state.backend: filesystem
+
+state.checkpoints.dir: file:///tmp/flink-checkpoints-directory
+
+state.savepoints.dir: file:///tmp/flink-savepoints-directory
+
+
+
+heartbeat.interval: 1000
+
+heartbeat.timeout: 5000
+
+
+
+rest.flamegraph.enabled: true
+
+web.backpressure.refresh-interval: 10000
+
+
+
+jobmanager.rpc.address: 52fc28cfb9b5
+
+parallelism.default: 2    
+
+
+
+
+
+jobmanager.rpc.address: jobmanager
+
+parallelism.default: 2
+
+
